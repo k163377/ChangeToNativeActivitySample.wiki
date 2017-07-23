@@ -1,0 +1,3 @@
+Welcome to the ChangeToNativeActivitySample wiki!
+
+javaのアクティビティからNativeActivityに遷移するサンプルプロジェクトです。
